@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Comment CommentText="GUI_QLBN">
+    <Position X="11.683" Y="1" Height="0.608" Width="5.6" />
+  </Comment>
+  <Comment CommentText="DTO_QLBN">
+    <Position X="18.25" Y="0.917" Height="0.608" Width="9" />
+  </Comment>
+  <Comment CommentText="BLL_QLBN">
+    <Position X="14" Y="5.25" Height="0.608" Width="3.608" />
+  </Comment>
+  <Comment CommentText="DAL_QLBN">
+    <Position X="19.475" Y="5.6" Height="0.608" Width="3.608" />
+  </Comment>
+  <Class Name="DoAnNhom15.Program">
+    <Position X="12" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Program\Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DoAnNhom15.GUI.HienThiHelper">
+    <Position X="13.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAEAAAAAAAAAAAQAQAAAAIAAAgIAAAAAAAgAA=</HashCode>
+      <FileName>GUI\HienThiGUI.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DoAnNhom15.GUI.ManHinhChinh">
+    <Position X="15.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAiAAAAAAAAAAAAAEEAAAAAAAIGIAAAAAAAAAAA=</HashCode>
+      <FileName>GUI\ManHinhChinhGUI.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DoAnNhom15.GUI.NhapLieuHelper">
+    <Position X="12" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAACAAAAAAAAAAAAAAAAAAAAAACAAAAAAAEAAAA=</HashCode>
+      <FileName>GUI\NhapGUI.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DoAnNhom15.DTO.BanhDTO" Collapsed="true">
+    <Position X="21.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AwAAAAIAAAQAQAAAAAAAEAAAAAQBAAAAAAAEAAAABAA=</HashCode>
+      <FileName>DTO\BanhDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DoAnNhom15.DTO.BanhHandmadeDTO">
+    <Position X="22" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAQAAAAEAQAAAAAAAAAAAAAAAAAAAAEAAAAAAAAA=</HashCode>
+      <FileName>DTO\BanhHandmadeDTO.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="DoAnNhom15.DTO.BanhKemDTO">
+    <Position X="23.75" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABAAAAAQAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTO\BanhKemDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DoAnNhom15.DTO.BanhNgotDTO">
+    <Position X="20" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAQAAgAAAAAAAAAAAAAAAAAEAAAAAAAAA=</HashCode>
+      <FileName>DTO\BanhNgotDTO.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="DoAnNhom15.DTO.KhachHangDTO">
+    <Position X="18.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAAAAAgAAAAIIAAAAAAAEAAAAAAAAAQAAAAEEA=</HashCode>
+      <FileName>DTO\KhachHangDTO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DoAnNhom15.DAL.BanhDAL">
+    <Position X="19.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAgAAAAAAAAAACAAAAAAAAAAAAABAAAAAAA=</HashCode>
+      <FileName>DAL\BanhDAL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DoAnNhom15.DAL.KhachHangDAL">
+    <Position X="21.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAIBAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAA=</HashCode>
+      <FileName>DAL\KhachHangDAL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DoAnNhom15.BLL.BanhBLL">
+    <Position X="14" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EwAAIBEAAAAAAAAAAAAAAAAABAAAAAACAAgACEAAAAA=</HashCode>
+      <FileName>BLL\BanhBLL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DoAnNhom15.BLL.KhachHangBLL">
+    <Position X="16" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAABgAAADAAAABgAAACAACBAEAAACAAAAAAAAAAAA=</HashCode>
+      <FileName>BLL\KhachHangBLL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="DoAnNhom15.DTO.ITroGia">
+    <Position X="25.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAA=</HashCode>
+      <FileName>DTO\ITroGiaDTO.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

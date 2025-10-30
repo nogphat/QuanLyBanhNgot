@@ -1,0 +1,204 @@
+@startuml
+
+skinparam packageStyle rectangle
+skinparam linetype ortho
+
+package "DTO Layer (Data Transfer Object)" <<Rectangle>> {
+    interface ITroGia {
+        + TinhGiaTroGia() : double
+    }
+
+    abstract class BanhDTO {
+        # tenBanh : string
+        # ngaySanXuat : DateTime
+        # hanSuDung : int
+        # giaBan : double
+        + TenBanh : string
+        + NgaySanXuat : DateTime
+        + HanSuDung : int
+        + GiaBan : double
+        + BanhDTO()
+        + BanhDTO(ten, nsx, hsd, gb)
+        + TinhSoNgayConLai() : int
+        + {abstract} TinhGiaKhuyenMai(soLuong) : double
+    }
+
+    class BanhKemDTO {
+        - kichThuoc : int
+        + KichThuoc : int
+        + BanhKemDTO()
+        + BanhKemDTO(ten, nsx, hsd, gb, kt)
+        + TinhGiaKhuyenMai(soLuong) : double
+    }
+
+    class BanhHandmadeDTO {
+        - dongBanh : string
+        + DongBanh : string
+        + BanhHandmadeDTO()
+        + BanhHandmadeDTO(ten, nsx, hsd, gb, db)
+        + TinhGiaKhuyenMai(soLuong) : double
+        + TinhGiaTroGia() : double
+    }
+
+    class BanhNgotDTO {
+        - cachBaoQuan : string
+        + CachBaoQuan : string
+        + BanhNgotDTO()
+        + BanhNgotDTO(ten, nsx, hsd, gb, cbq)
+        + TinhGiaKhuyenMai(soLuong) : double
+        + TinhGiaTroGia() : double
+    }
+
+    class KhachHangDTO {
+        - maKH : string
+        - tenKH : string
+        - sDT : string
+        - danhSachBanhDaMua : List<BanhDTO>
+        + MaKH : string
+        + TenKH : string
+        + SDT : string
+        + DanhSachBanhDaMua : List<BanhDTO>
+        + KhachHangDTO()
+        + KhachHangDTO(ma, ten, sdt, danhSach)
+    }
+
+    BanhDTO <|-- BanhKemDTO
+    BanhDTO <|-- BanhHandmadeDTO
+    BanhDTO <|-- BanhNgotDTO
+    ITroGia <|.. BanhHandmadeDTO
+    ITroGia <|.. BanhNgotDTO
+    KhachHangDTO "1" *-- "*" BanhDTO : chứa
+}
+
+package "DAL Layer (Data Access Layer)" <<Rectangle>> {
+    class BanhDAL {
+        - duongDanFile : string
+        + DocDanhSachBanh() : List<BanhDTO>
+        + LuuDanhSachBanh(danhSach) : void
+    }
+
+    class KhachHangDAL {
+        - duongDanFile : string
+        - banhDAL : BanhDAL
+        + KhachHangDAL()
+        + DocDanhSachKhachHang(danhSachBanh) : List<KhachHangDTO>
+        + LuuDanhSachKhachHang(danhSach) : void
+    }
+
+    KhachHangDAL --> BanhDAL : sử dụng
+    BanhDAL ..> BanhDTO : trả về
+    BanhDAL ..> BanhKemDTO : tạo
+    BanhDAL ..> BanhHandmadeDTO : tạo
+    BanhDAL ..> BanhNgotDTO : tạo
+    KhachHangDAL ..> KhachHangDTO : trả về
+}
+
+package "BLL Layer (Business Logic Layer)" <<Rectangle>> {
+    class BanhBLL {
+        - banhDAL : BanhDAL
+        - danhSachBanh : List<BanhDTO>
+        + DanhSachBanh : List<BanhDTO>
+        + BanhBLL()
+        + DocDuLieu() : void
+        + LuuDuLieu() : void
+        + ThemBanh(banh) : bool
+        + TimKiemTheoTen(ten) : BanhDTO
+        + CapNhatGiaBanhHandmade() : int
+        + LayBanhGiaTren(gia) : List<BanhDTO>
+        + LayTatCaBanhHandmade() : List<BanhDTO>
+        + LayBanhSanXuatTren3Thang() : List<BanhDTO>
+        + LayBanhTheoLoai(loai) : List<BanhDTO>
+    }
+
+    class KhachHangBLL {
+        - khachHangDAL : KhachHangDAL
+        - danhSachKhachHang : List<KhachHangDTO>
+        - banhBLL : BanhBLL
+        + DanhSachKhachHang : List<KhachHangDTO>
+        + KhachHangBLL(banhBLL)
+        + DocDuLieu() : void
+        + LuuDuLieu() : void
+        + ThemKhachHang(khachHang) : bool
+        + KiemTraMaTonTai(maKH) : bool
+        + KiemTraSDTTonTai(sdt) : bool
+        + TimKhachHangTheoTen(ten) : KhachHangDTO
+        + LayKhachHangMuaNhieuHon(soLuong) : List<KhachHangDTO>
+        + ThemBanhVaoGioHang(kh, banh) : bool
+    }
+
+    BanhBLL --> BanhDAL : sử dụng
+    BanhBLL ..> BanhDTO : quản lý
+    KhachHangBLL --> KhachHangDAL : sử dụng
+    KhachHangBLL --> BanhBLL : phụ thuộc
+    KhachHangBLL ..> KhachHangDTO : quản lý
+}
+
+package "GUI Layer (Presentation Layer)" <<Rectangle>> {
+    class HienThiHelper <<static>> {
+        + {static} HienThiTieuDeBanh() : void
+        + {static} HienThiBanh(banh) : void
+        + {static} HienThiDanhSachBanh(danhSach, tieuDe) : void
+        + {static} HienThiTieuDeKhachHang() : void
+        + {static} HienThiKhachHangCoBan(kh) : void
+        + {static} HienThiKhachHangChiTiet(kh) : void
+        + {static} HienThiDanhSachKhachHang(danhSach) : void
+    }
+
+    class NhapLieuHelper {
+        - banhBLL : BanhBLL
+        + NhapLieuHelper(banhBLL)
+        + NhapBanhMoi() : BanhDTO
+        + NhapKhachHangMoi(khachHangBLL) : KhachHangDTO
+        + ChonBanhMua() : BanhDTO
+    }
+
+    class ManHinhChinh {
+        - banhBLL : BanhBLL
+        - khachHangBLL : KhachHangBLL
+        - nhapLieuHelper : NhapLieuHelper
+        + ManHinhChinh()
+        + KhoiTao() : void
+        - HienThiMenu() : void
+        - ThucHienMuaBanh(khachHang) : void
+        - XuLyChucNang(luaChon) : void
+        + ChayUngDung() : void
+    }
+
+    ManHinhChinh --> BanhBLL : sử dụng
+    ManHinhChinh --> KhachHangBLL : sử dụng
+    ManHinhChinh --> NhapLieuHelper : sử dụng
+    ManHinhChinh ..> HienThiHelper : sử dụng
+    NhapLieuHelper --> BanhBLL : sử dụng
+    HienThiHelper ..> BanhDTO : hiển thị
+    HienThiHelper ..> KhachHangDTO : hiển thị
+}
+
+package "Main" <<Rectangle>> {
+    class Program {
+        + {static} Main(args) : void
+    }
+
+    Program ..> ManHinhChinh : khởi tạo
+}
+
+note right of BanhDTO
+  Lớp cơ sở trừu tượng 
+  cho tất cả các loại bánh
+end note
+
+note right of BanhBLL
+  Xử lý logic nghiệp vụ
+  liên quan đến sản phẩm bánh
+end note
+
+note right of KhachHangBLL
+  Xử lý logic nghiệp vụ
+  liên quan đến khách hàng
+end note
+
+note right of ManHinhChinh
+  Điều khiển toàn bộ
+  giao diện người dùng
+end note
+
+@enduml

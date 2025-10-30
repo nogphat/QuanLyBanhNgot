@@ -1,0 +1,42 @@
+/Users/hqsu/QuanLyBanhNgot/obj/Debug/net9.0/QuanLyBanhNgot.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hqsu/QuanLyBanhNgot/obj/Debug/net9.0/QuanLyBanhNgot.AssemblyInfoInputs.cache
+/Users/hqsu/QuanLyBanhNgot/obj/Debug/net9.0/QuanLyBanhNgot.AssemblyInfo.cs
+/Users/hqsu/QuanLyBanhNgot/obj/Debug/net9.0/QuanLyBanhNgot.csproj.CoreCompileInputs.cache
+/Users/hqsu/QuanLyBanhNgot/bin/Debug/net9.0/QuanLyBanhNgot
+/Users/hqsu/QuanLyBanhNgot/bin/Debug/net9.0/QuanLyBanhNgot.deps.json
+/Users/hqsu/QuanLyBanhNgot/bin/Debug/net9.0/QuanLyBanhNgot.runtimeconfig.json
+/Users/hqsu/QuanLyBanhNgot/bin/Debug/net9.0/QuanLyBanhNgot.dll
+/Users/hqsu/QuanLyBanhNgot/bin/Debug/net9.0/QuanLyBanhNgot.pdb
+/Users/hqsu/QuanLyBanhNgot/obj/Debug/net9.0/QuanLyBanhNgot.dll
+/Users/hqsu/QuanLyBanhNgot/obj/Debug/net9.0/refint/QuanLyBanhNgot.dll
+/Users/hqsu/QuanLyBanhNgot/obj/Debug/net9.0/QuanLyBanhNgot.pdb
+/Users/hqsu/QuanLyBanhNgot/obj/Debug/net9.0/QuanLyBanhNgot.genruntimeconfig.cache
+/Users/hqsu/QuanLyBanhNgot/obj/Debug/net9.0/ref/QuanLyBanhNgot.dll
+C:\Users\phatg\Downloads\QuanLyBanhNgot (1)\QuanLyBanhNgot\bin\Debug\net9.0\QuanLyBanhNgot.exe
+C:\Users\phatg\Downloads\QuanLyBanhNgot (1)\QuanLyBanhNgot\bin\Debug\net9.0\QuanLyBanhNgot.deps.json
+C:\Users\phatg\Downloads\QuanLyBanhNgot (1)\QuanLyBanhNgot\bin\Debug\net9.0\QuanLyBanhNgot.runtimeconfig.json
+C:\Users\phatg\Downloads\QuanLyBanhNgot (1)\QuanLyBanhNgot\bin\Debug\net9.0\QuanLyBanhNgot.dll
+C:\Users\phatg\Downloads\QuanLyBanhNgot (1)\QuanLyBanhNgot\bin\Debug\net9.0\QuanLyBanhNgot.pdb
+C:\Users\phatg\Downloads\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\QuanLyBanhNgot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\phatg\Downloads\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\QuanLyBanhNgot.AssemblyInfoInputs.cache
+C:\Users\phatg\Downloads\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\QuanLyBanhNgot.AssemblyInfo.cs
+C:\Users\phatg\Downloads\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\QuanLyBanhNgot.csproj.CoreCompileInputs.cache
+C:\Users\phatg\Downloads\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\QuanLyBanhNgot.dll
+C:\Users\phatg\Downloads\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\refint\QuanLyBanhNgot.dll
+C:\Users\phatg\Downloads\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\QuanLyBanhNgot.pdb
+C:\Users\phatg\Downloads\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\QuanLyBanhNgot.genruntimeconfig.cache
+C:\Users\phatg\Downloads\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\ref\QuanLyBanhNgot.dll
+C:\Study\C#\Do an lthdt\Do an lthdt\QuanLyBanhNgot (1)\QuanLyBanhNgot\bin\Debug\net9.0\QuanLyBanhNgot.exe
+C:\Study\C#\Do an lthdt\Do an lthdt\QuanLyBanhNgot (1)\QuanLyBanhNgot\bin\Debug\net9.0\QuanLyBanhNgot.deps.json
+C:\Study\C#\Do an lthdt\Do an lthdt\QuanLyBanhNgot (1)\QuanLyBanhNgot\bin\Debug\net9.0\QuanLyBanhNgot.runtimeconfig.json
+C:\Study\C#\Do an lthdt\Do an lthdt\QuanLyBanhNgot (1)\QuanLyBanhNgot\bin\Debug\net9.0\QuanLyBanhNgot.dll
+C:\Study\C#\Do an lthdt\Do an lthdt\QuanLyBanhNgot (1)\QuanLyBanhNgot\bin\Debug\net9.0\QuanLyBanhNgot.pdb
+C:\Study\C#\Do an lthdt\Do an lthdt\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\QuanLyBanhNgot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Study\C#\Do an lthdt\Do an lthdt\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\QuanLyBanhNgot.AssemblyInfoInputs.cache
+C:\Study\C#\Do an lthdt\Do an lthdt\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\QuanLyBanhNgot.AssemblyInfo.cs
+C:\Study\C#\Do an lthdt\Do an lthdt\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\QuanLyBanhNgot.csproj.CoreCompileInputs.cache
+C:\Study\C#\Do an lthdt\Do an lthdt\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\QuanLyBanhNgot.dll
+C:\Study\C#\Do an lthdt\Do an lthdt\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\refint\QuanLyBanhNgot.dll
+C:\Study\C#\Do an lthdt\Do an lthdt\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\QuanLyBanhNgot.pdb
+C:\Study\C#\Do an lthdt\Do an lthdt\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\QuanLyBanhNgot.genruntimeconfig.cache
+C:\Study\C#\Do an lthdt\Do an lthdt\QuanLyBanhNgot (1)\QuanLyBanhNgot\obj\Debug\net9.0\ref\QuanLyBanhNgot.dll

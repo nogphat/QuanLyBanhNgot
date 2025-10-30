@@ -1,0 +1,149 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CuaHangBanh>
+  <DanhSachSanPham>
+    <SanPham Loai="BanhKem">
+      <KichThuoc>28</KichThuoc>
+      <TenBanh>Bánh kem dâu tây</TenBanh>
+      <NgaySanXuat>2025-10-15</NgaySanXuat>
+      <ThoiHanSuDung>7</ThoiHanSuDung>
+      <GiaBan>250000</GiaBan>
+    </SanPham>
+    <SanPham Loai="BanhKem">
+      <KichThuoc>20</KichThuoc>
+      <TenBanh>Bánh kem socola</TenBanh>
+      <NgaySanXuat>2025-10-16</NgaySanXuat>
+      <ThoiHanSuDung>5</ThoiHanSuDung>
+      <GiaBan>180000</GiaBan>
+    </SanPham>
+    <SanPham Loai="BanhKem">
+      <KichThuoc>32</KichThuoc>
+      <TenBanh>Bánh kem sinh nhật</TenBanh>
+      <NgaySanXuat>2025-10-17</NgaySanXuat>
+      <ThoiHanSuDung>5</ThoiHanSuDung>
+      <GiaBan>320000</GiaBan>
+    </SanPham>
+    <SanPham Loai="BanhKem">
+      <KichThuoc>18</KichThuoc>
+      <TenBanh>Bánh kem trái cây</TenBanh>
+      <NgaySanXuat>2025-10-18</NgaySanXuat>
+      <ThoiHanSuDung>3</ThoiHanSuDung>
+      <GiaBan>120000</GiaBan>
+    </SanPham>
+    <SanPham Loai="BanhHandmade">
+      <DongBanh>singapore</DongBanh>
+      <TenBanh>Bánh bông lan trứng muối</TenBanh>
+      <NgaySanXuat>2025-10-10</NgaySanXuat>
+      <ThoiHanSuDung>30</ThoiHanSuDung>
+      <GiaBan>85000</GiaBan>
+    </SanPham>
+    <SanPham Loai="BanhHandmade">
+      <DongBanh>đài loan</DongBanh>
+      <TenBanh>Bánh phô mai Đài Loan</TenBanh>
+      <NgaySanXuat>2025-10-12</NgaySanXuat>
+      <ThoiHanSuDung>20</ThoiHanSuDung>
+      <GiaBan>95000</GiaBan>
+    </SanPham>
+    <SanPham Loai="BanhHandmade">
+      <DongBanh>singapore</DongBanh>
+      <TenBanh>Bánh bông lan cuộn</TenBanh>
+      <NgaySanXuat>2025-10-14</NgaySanXuat>
+      <ThoiHanSuDung>15</ThoiHanSuDung>
+      <GiaBan>75000</GiaBan>
+    </SanPham>
+    <SanPham Loai="BanhHandmade">
+      <DongBanh>singapore</DongBanh>
+      <TenBanh>Bánh bông lan sữa tươi</TenBanh>
+      <NgaySanXuat>2025-07-10</NgaySanXuat>
+      <ThoiHanSuDung>25</ThoiHanSuDung>
+      <GiaBan>68000</GiaBan>
+    </SanPham>
+    <SanPham Loai="BanhNgot">
+      <CachBaoQuanLanh>true</CachBaoQuanLanh>
+      <TenBanh>Bánh su kem</TenBanh>
+      <NgaySanXuat>2025-10-17</NgaySanXuat>
+      <ThoiHanSuDung>3</ThoiHanSuDung>
+      <GiaBan>45000</GiaBan>
+    </SanPham>
+    <SanPham Loai="BanhNgot">
+      <CachBaoQuanLanh>false</CachBaoQuanLanh>
+      <TenBanh>Bánh quy bơ</TenBanh>
+      <NgaySanXuat>2025-09-20</NgaySanXuat>
+      <ThoiHanSuDung>60</ThoiHanSuDung>
+      <GiaBan>55000</GiaBan>
+    </SanPham>
+    <SanPham Loai="BanhNgot">
+      <CachBaoQuanLanh>true</CachBaoQuanLanh>
+      <TenBanh>Bánh macaron</TenBanh>
+      <NgaySanXuat>2025-10-15</NgaySanXuat>
+      <ThoiHanSuDung>10</ThoiHanSuDung>
+      <GiaBan>120000</GiaBan>
+    </SanPham>
+    <SanPham Loai="BanhNgot">
+      <CachBaoQuanLanh>true</CachBaoQuanLanh>
+      <TenBanh>Bánh tiramisu</TenBanh>
+      <NgaySanXuat>2025-10-16</NgaySanXuat>
+      <ThoiHanSuDung>4</ThoiHanSuDung>
+      <GiaBan>95000</GiaBan>
+    </SanPham>
+    <SanPham Loai="BanhNgot">
+      <CachBaoQuanLanh>false</CachBaoQuanLanh>
+      <TenBanh>Bánh croissant</TenBanh>
+      <NgaySanXuat>2025-10-18</NgaySanXuat>
+      <ThoiHanSuDung>2</ThoiHanSuDung>
+      <GiaBan>35000</GiaBan>
+    </SanPham>
+  </DanhSachSanPham>
+  <DanhSachKhachHang>
+    <KhachHang>
+      <MaKhachHang>KH001</MaKhachHang>
+      <TenKhachHang>Nguyễn Văn An</TenKhachHang>
+      <SoDienThoai>0901234567</SoDienThoai>
+      <DanhSachBanhDaMua>
+        <TenBanh>Bánh kem dâu tây</TenBanh>
+        <TenBanh>Bánh bông lan trứng muối</TenBanh>
+        <TenBanh>Bánh su kem</TenBanh>
+      </DanhSachBanhDaMua>
+    </KhachHang>
+    <KhachHang>
+      <MaKhachHang>KH002</MaKhachHang>
+      <TenKhachHang>Trần Thị Bình</TenKhachHang>
+      <SoDienThoai>0912345678</SoDienThoai>
+      <DanhSachBanhDaMua>
+        <TenBanh>Bánh bông lan trứng muối</TenBanh>
+        <TenBanh>Bánh phô mai Đài Loan</TenBanh>
+        <TenBanh>Bánh bông lan cuộn</TenBanh>
+        <TenBanh>Bánh bông lan sữa tươi</TenBanh>
+        <TenBanh>Bánh quy bơ</TenBanh>
+      </DanhSachBanhDaMua>
+    </KhachHang>
+    <KhachHang>
+      <MaKhachHang>KH003</MaKhachHang>
+      <TenKhachHang>Lê Minh Cường</TenKhachHang>
+      <SoDienThoai>0923456789</SoDienThoai>
+      <DanhSachBanhDaMua>
+        <TenBanh>Bánh kem sinh nhật</TenBanh>
+        <TenBanh>Bánh macaron</TenBanh>
+      </DanhSachBanhDaMua>
+    </KhachHang>
+    <KhachHang>
+      <MaKhachHang>KH004</MaKhachHang>
+      <TenKhachHang>Phạm Thu Dung</TenKhachHang>
+      <SoDienThoai>0934567890</SoDienThoai>
+      <DanhSachBanhDaMua>
+        <TenBanh>Bánh kem socola</TenBanh>
+        <TenBanh>Bánh tiramisu</TenBanh>
+        <TenBanh>Bánh croissant</TenBanh>
+        <TenBanh>Bánh su kem</TenBanh>
+      </DanhSachBanhDaMua>
+    </KhachHang>
+    <KhachHang>
+      <MaKhachHang>KH005</MaKhachHang>
+      <TenKhachHang>Hoàng Văn Em</TenKhachHang>
+      <SoDienThoai>0945678901</SoDienThoai>
+      <DanhSachBanhDaMua>
+        <TenBanh>Bánh quy bơ</TenBanh>
+      </DanhSachBanhDaMua>
+    </KhachHang>
+	
+  </DanhSachKhachHang>
+</CuaHangBanh>
